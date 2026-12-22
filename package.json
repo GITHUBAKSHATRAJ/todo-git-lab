@@ -1,0 +1,19 @@
+{
+  "name": "todo-git-lab",
+  "version": "1.0.0",
+  "description": "TypeScript Todo App Team Lab - Git branches, PRs, and merge conflict resolution",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "check": "tsc --noEmit --strict",
+    "test": "tsx --test tests/add.test.ts tests/filter.test.ts tests/update-delete.test.ts",
+    "test:a": "tsx --test tests/add.test.ts",
+    "test:b": "tsx --test tests/filter.test.ts",
+    "test:c": "tsx --test tests/update-delete.test.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
